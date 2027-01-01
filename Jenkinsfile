@@ -60,7 +60,7 @@ pipeline {
         checkout([$class: 'GitSCM',
           branches: [[name: "*/${params.GIT_BRANCH}"]],
           userRemoteConfigs: [[
-            url: 'git@github.com:moyu-777/mall-admin-web.git',
+            url: 'git@github.com:hugo11032/mall-admin-web.git',
             credentialsId: 'github-pvt'
           ]],
           extensions: [
